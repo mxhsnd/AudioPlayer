@@ -1,0 +1,42 @@
+# Build outputs
+/build/
+/build-*/
+/build*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+*.ninja
+.ninja_*
+
+# Qt Creator / IDE
+.qtcreator/
+*.pro.user
+*.user
+*.autosave
+*.creator
+*.creator.user
+*.creator.user.*
+*.qtc_clangd/
+
+# Binaries / libraries
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.pdb
+
+# Logs and runtime data
+/logs/
+*.log
+*.tmp
+
+# Local dependencies
+/3rdparty/ffmpeg/
+
+# OS files
+.DS_Store
+Thumbs.db
